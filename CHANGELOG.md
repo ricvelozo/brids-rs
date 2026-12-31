@@ -1,5 +1,10 @@
 # Releases
 
+## Version 0.6.0 (2026-12-30)
+
+* Use Rust 2024 and update dependencies
+* Fix `no_std` builds
+
 ## Version 0.5.1 (2024-10-02)
 
 * Refactor and improve documentation
