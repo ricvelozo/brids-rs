@@ -16,7 +16,7 @@ use core::str::FromStr;
 
 #[cfg(feature = "rand")]
 use rand::{
-    Rng,
+    RngExt,
     distr::{Distribution, StandardUniform},
 };
 
@@ -292,7 +292,7 @@ impl FromStr for Cnpj {
 
 #[cfg(feature = "rand")]
 impl Distribution<Cnpj> for StandardUniform {
-    fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> Cnpj {
+    fn sample<R: RngExt + ?Sized>(&self, rng: &mut R) -> Cnpj {
         let mut numbers = [0; 14];
         for number in &mut numbers[..8] {
             *number = rng.random_range(0..=9);

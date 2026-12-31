@@ -1,5 +1,16 @@
 # brids
 
+[![Pipeline]][gitlab.com]
+[![Latest version]][crates.io]
+[![Documentation]][docs.rs]
+
+[Pipeline]: https://gitlab.com/ricvelozo/brids-rs/badges/master/pipeline.svg
+[gitlab.com]: https://gitlab.com/ricvelozo/brids-rs/pipelines
+[Latest Version]: https://img.shields.io/crates/v/brids.svg
+[crates.io]: https://crates.io/crates/brids
+[Documentation]: https://docs.rs/brids/badge.svg
+[docs.rs]: https://docs.rs/brids
+
 Parse and generate random CPF and CNPJ, Brazil's ID numbers.
 
 ## Usage

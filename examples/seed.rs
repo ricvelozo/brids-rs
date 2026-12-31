@@ -12,7 +12,7 @@
 
 use brids::{Cnpj, Cpf};
 use rand::rngs::StdRng;
-use rand::{Rng, SeedableRng};
+use rand::{RngExt, SeedableRng};
 
 fn main() {
     let mut rng = StdRng::seed_from_u64(123);

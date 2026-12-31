@@ -16,7 +16,7 @@ use core::str::FromStr;
 
 #[cfg(feature = "rand")]
 use rand::{
-    Rng,
+    RngExt,
     distr::{Distribution, StandardUniform},
 };
 
@@ -252,7 +252,7 @@ impl FromStr for Cpf {
 
 #[cfg(feature = "rand")]
 impl Distribution<Cpf> for StandardUniform {
-    fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> Cpf {
+    fn sample<R: RngExt + ?Sized>(&self, rng: &mut R) -> Cpf {
         let mut numbers = [0; 11];
         for number in &mut numbers[..9] {
             *number = rng.random_range(0..=9);
